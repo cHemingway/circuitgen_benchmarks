@@ -37,3 +37,8 @@ time and cost loosely.
 
 There is one run per combination, so small gaps mean little. The report lists the
 [other caveats](results/README.md#caveats).
+
+## Licence
+
+[MIT](LICENSE), except for text from other people. The transcripts and reviews quote datasheets, the Solartron manual and web
+pages that the models read, and those stay under their owners' terms.
