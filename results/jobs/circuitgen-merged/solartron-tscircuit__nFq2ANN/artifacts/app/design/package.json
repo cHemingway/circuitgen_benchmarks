@@ -1,0 +1,23 @@
+{
+  "name": "design",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node --import tsx ./node_modules/@tscircuit/cli/dist/cli/main.js build src/index.tsx --pcb-svgs --schematic-svgs",
+    "export:gerbers": "node --import tsx ./node_modules/@tscircuit/cli/dist/cli/main.js export dist/src/index/circuit.json -f gerbers -o /app/output/gerbers.zip",
+    "export:schematic": "node --import tsx ./node_modules/@tscircuit/cli/dist/cli/main.js export dist/src/index/circuit.json -f schematic-pdf -o /app/output/schematic.pdf",
+    "export:outputs": "node --import tsx scripts/export_outputs.mts",
+    "export:all": "npm run export:gerbers && npm run export:schematic && npm run export:outputs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "tscircuit": "0.0.3386"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "tsx": "^4.23.16"
+  }
+}

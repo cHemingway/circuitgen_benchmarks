@@ -1,0 +1,610 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.125,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.25,
+        "min_via_annular_width": 0.1,
+        "min_hole_to_hole": 0.25,
+        "min_copper_edge_clearance": 0.4,
+        "min_hole_clearance": 0.2,
+        "solder_mask_to_copper_clearance": 0.0,
+        "min_text_height": 0.7,
+        "min_text_thickness": 0.1,
+        "min_silk_clearance": 0.0
+      },
+      "track_widths": [],
+      "via_dimensions": []
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "solartron_7075_interface.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6,
+        "name": "Default",
+        "priority": 2147483647,
+        "clearance": 0.13,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "bus_width": 12,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6,
+        "name": "Meter",
+        "priority": 10,
+        "clearance": 0.13,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "bus_width": 12,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6,
+        "name": "MeterPower",
+        "priority": 5,
+        "clearance": 0.13,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "bus_width": 12,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6,
+        "name": "USBPower",
+        "priority": 4,
+        "clearance": 0.13,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "MeterPower",
+        "pattern": "+5V_ISO"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "/Meter connector and command drivers/CHASSIS"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_1E0"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_1E1"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_1E2"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_1E3"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_1E4"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_1E5"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_1E6"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_2E0"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_2E1"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_2E2"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_2E3"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_2E4"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_2E5"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_4E0"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_4E1"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_4E2"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_4E3"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_4E4"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_4E5"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_8E0"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_8E1"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_8E2"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_8E3"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_8E4"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "BCD_8E5"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "CHAIN0"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "CHAIN1"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "CHAIN2"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "CHAIN3"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "CHAIN4"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "CMD_CHAIN"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "DATA_CAN_CHANGE"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "FUNC_CMD_A"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "FUNC_CMD_B"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "FUNC_OUT_A"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "FUNC_OUT_B"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "GNDISO"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "INT_CMD_1"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "INT_CMD_2"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "INT_CMD_4"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "ISO_LATCH"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "ISO_MISO"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "ISO_MOSI"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "ISO_SCK"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(D2-A)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(Q1-D)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(Q2-D)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN1-R1.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN1-R2.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN1-R3.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN1-R4.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN10-R1.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN10-R2.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN10-R3.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN10-R4.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN13-R1.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN13-R2.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN13-R3.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN13-R4.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN14-R1.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN14-R2.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN14-R3.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN14-R4.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN17-R1.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN17-R2.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN17-R3.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN17-R4.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN18-R1.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN18-R2.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN18-R3.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN18-R4.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN2-R1.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN2-R2.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN2-R3.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN2-R4.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN5-R1.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN5-R2.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN5-R3.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN5-R4.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN6-R1.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN6-R2.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN6-R3.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN6-R4.2)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN9-R1.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN9-R2.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN9-R3.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(RN9-R4.1)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(U10-K)"
+      },
+      {
+        "netclass": "MeterPower",
+        "pattern": "Net-(U4-+VO)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "Net-(U9-K)"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "OVERLOAD"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "POL_NEG"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "POL_POS"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "PRINT_LEVEL"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "PRINT_PULSE"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "PULSE_DRV"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "RANGE_CMD_1"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "RANGE_CMD_2"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "RANGE_CMD_4"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "RANGE_HOLD"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "RANGE_OUT_1"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "RANGE_OUT_2"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "RANGE_OUT_4"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "SAMPLE_PULSE"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "nISO_OE"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "nLOCKOUT"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "nRATIO"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "nSAMPLE"
+      },
+      {
+        "netclass": "USBPower",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "USBPower",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "USBPower",
+        "pattern": "Net-(U4-+VIN)"
+      },
+      {
+        "netclass": "USBPower",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "unconnected-(U11-*"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "unconnected-(U12-*"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "unconnected-(U13-*"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "unconnected-(U14-*"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "unconnected-(U15-*"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "unconnected-(U16-*"
+      },
+      {
+        "netclass": "Meter",
+        "pattern": "unconnected-(U17-*"
+      }
+    ],
+    "netclass_assignments": null,
+    "net_colors": null
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [],
+  "text_variables": {}
+}

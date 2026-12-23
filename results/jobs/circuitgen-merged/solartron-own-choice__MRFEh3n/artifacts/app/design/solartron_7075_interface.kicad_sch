@@ -1,0 +1,310 @@
+(kicad_sch
+	(version 20250114)
+	(generator "make_sch")
+	(uuid "e680e79a-da5f-59e3-a4ba-5ddceafad982")
+	(paper "A4")
+	(title_block
+		(title "Solartron 7075 isolated USB interface: overview")
+		(date "2026-12-23")
+		(rev "A")
+		(company "Solartron 7075 / 70754 isolated USB interface")
+		(comment 1 "Signals isolated by U5-U10 (TLP2361), power by U4 (IB0505LS-1WR3)")
+	)
+	(lib_symbols)
+	(text "USB-B connector, RP2354A,\n3.3 V regulator, buttons,\nSWD, status LED"
+		(exclude_from_sim no)
+		(at 24 60 0)
+		(effects
+			(font
+				(size 2.0 2.0)
+			)
+			(justify left top)
+		)
+		(uuid "3ae4ef75-f904-5938-b0aa-f42aa44f2109")
+	)
+	(text "6 x TLP2361 optocoupler,\nisolated 5 V converter"
+		(exclude_from_sim no)
+		(at 99 60 0)
+		(effects
+			(font
+				(size 2.0 2.0)
+			)
+			(justify left top)
+		)
+		(uuid "81e85f73-0571-564e-8b11-64c30de83dfa")
+	)
+	(text "36 meter outputs into\n5 x 74HCT165"
+		(exclude_from_sim no)
+		(at 174 40 0)
+		(effects
+			(font
+				(size 2.0 2.0)
+			)
+			(justify left top)
+		)
+		(uuid "3cab16b7-6b6b-5a2f-bc1f-a6cebbe0d980")
+	)
+	(text "D-sub plug to SKB,\n2 x TPIC6B595 open-drain\ndrivers, SAMPLE pulse"
+		(exclude_from_sim no)
+		(at 174 100 0)
+		(effects
+			(font
+				(size 2.0 2.0)
+			)
+			(justify left top)
+		)
+		(uuid "ae9de76c-5fbf-54de-a5f4-d05105732811")
+	)
+	(polyline
+		(pts
+			(xy 82 70)
+			(xy 95 70)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 0 0 160 1)
+		)
+		(uuid "ca30d72b-620b-5443-97da-df56d4904c3c")
+	)
+	(polyline
+		(pts
+			(xy 157 64)
+			(xy 170 54)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 0 0 160 1)
+		)
+		(uuid "19f6951e-b1be-519c-a7be-feba34c78ff6")
+	)
+	(polyline
+		(pts
+			(xy 157 76)
+			(xy 170 106)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 0 0 160 1)
+		)
+		(uuid "72f6bdc6-d454-57d8-9045-fdf08ea44db3")
+	)
+	(polyline
+		(pts
+			(xy 126 46)
+			(xy 126 25)
+		)
+		(stroke
+			(width 0.6)
+			(type dash)
+			(color 200 0 0 1)
+		)
+		(uuid "278911d2-d8e3-551f-be14-356a7df429a8")
+	)
+	(polyline
+		(pts
+			(xy 126 92)
+			(xy 126 138)
+		)
+		(stroke
+			(width 0.6)
+			(type dash)
+			(color 200 0 0 1)
+		)
+		(uuid "2b50f87c-dabf-5a74-a846-6efe6c92c57c")
+	)
+	(text "USB side (GND)"
+		(exclude_from_sim no)
+		(at 84 28 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "28995058-e996-5172-8402-e05caee62879")
+	)
+	(text "Meter side (GNDISO)"
+		(exclude_from_sim no)
+		(at 129 28 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "d8849092-3bb1-5132-98eb-62a4596ebcff")
+	)
+	(text "The board plugs into SKB, the 50-way socket on the 70754 Parallel BCD Interface Unit (manual section 9).\nSignals crossing the barrier: SCK, MOSI, MISO, LATCH, /OE, /DRDY. Nets with the same global label are connected between sheets."
+		(exclude_from_sim no)
+		(at 20 146 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "61c75432-deb5-5497-844b-1725ae5e5b70")
+	)
+	(sheet
+		(at 20 50)
+		(size 62 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "fb5bd292-08f7-557e-a1be-5e21e794aac4")
+		(property "Sheetname" "USB, MCU and USB-side power"
+			(at 20 49 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_mcu.kicad_sch"
+			(at 20 90.6 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "solartron_7075_interface"
+				(path "/e680e79a-da5f-59e3-a4ba-5ddceafad982"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 95 50)
+		(size 62 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "f9e22eec-0490-55c8-98c1-2c800a765523")
+		(property "Sheetname" "Isolation barrier"
+			(at 95 49 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "isolation.kicad_sch"
+			(at 95 90.6 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "solartron_7075_interface"
+				(path "/e680e79a-da5f-59e3-a4ba-5ddceafad982"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170 30)
+		(size 62 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "d0b5d476-cb1e-5477-8d89-359991a73b87")
+		(property "Sheetname" "Meter outputs to shift registers"
+			(at 170 29 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "inputs.kicad_sch"
+			(at 170 70.6 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "solartron_7075_interface"
+				(path "/e680e79a-da5f-59e3-a4ba-5ddceafad982"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170 90)
+		(size 62 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "5cad3156-0fc5-5e1d-b7ec-548f4ea0dff2")
+		(property "Sheetname" "Meter connector and command drivers"
+			(at 170 89 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "commands.kicad_sch"
+			(at 170 130.6 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "solartron_7075_interface"
+				(path "/e680e79a-da5f-59e3-a4ba-5ddceafad982"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

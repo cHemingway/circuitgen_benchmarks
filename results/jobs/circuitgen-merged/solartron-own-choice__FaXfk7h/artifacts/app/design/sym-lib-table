@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "SKB")(type "KiCad")(uri "${KIPRJMOD}/SKB.kicad_sym")(options "")(descr "70754 interface parts"))
+)

@@ -1,0 +1,10 @@
+Schematic matches all 383 connected pads including both USB shell tabs, 99 nets.
+Continuous all-layer copper gap from x = 78.280 to 81.790 mm (3.510 mm).
+Only U13-U19 and PS1 have pins in both domains.
+Input shift order in SKB pin numbers, 0 is a grounded bit [1, 2, 3, 4, 18, 19, 20, 21, 5, 6, 7, 8, 22, 23, 24, 25, 9, 10, 11, 12, 26, 27, 28, 29, 13, 14, 15, 16, 0, 30, 31, 32, 0, 0, 0, 36, 35, 34, 33, 17]
+Output shift order in SKB pin numbers, 0 is an unused bit [0, 0, 0, 50, 49, 48, 47, 46, 45, 44, 43, 42, 41, 40, 39, 38]
+USB_M 16.465 mm
+USB_P 13.143 mm
+DP 1.616 mm
+DM 1.616 mm
+All references present on schematic PDF. Gerber ZIP integrity verified.

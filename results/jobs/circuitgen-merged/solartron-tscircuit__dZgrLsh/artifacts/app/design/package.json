@@ -1,0 +1,20 @@
+{
+  "name": "solartron-7075-interface",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.circuit.tsx",
+  "dependencies": {
+    "tscircuit": "0.0.3386"
+  },
+  "devDependencies": {
+    "gerber-to-svg": "^4.2.8",
+    "pdfkit": "^0.17.2",
+    "svg-to-pdfkit": "^0.1.8"
+  },
+  "scripts": {
+    "build": "tsci build index.circuit.tsx --ignore-errors --disable-parts-engine",
+    "labels": "python3 scripts/place_labels.py",
+    "export": "bun scripts/export.ts",
+    "check": "bun scripts/check_output.ts"
+  }
+}

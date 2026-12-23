@@ -1,0 +1,17 @@
+(version 1)
+# Everything on the meter side is in a net class whose name starts with "Meter".
+(rule "Isolation: meter side to USB side"
+  (condition "A.NetClass == 'Meter*' && B.NetClass != 'Meter*'")
+  (constraint clearance (min 3.6mm)))
+(rule "Isolation: planes and tracks 4.8 mm apart"
+  (condition "A.NetClass == 'Meter*' && B.NetClass != 'Meter*' && A.Type != 'Pad' && B.Type != 'Pad'")
+  (constraint clearance (min 4.8mm)))
+(rule "Chassis pads"
+  (condition "A.NetName == '*CHASSIS' && B.NetName != '*CHASSIS'")
+  (constraint clearance (min 0.5mm)))
+
+# J3 pin 37 (meter earth) also joins the solid GNDISO plane on In1; on the two outer
+# layers the neighbouring tracks leave room for a single spoke.
+(rule "Meter earth pin spokes"
+  (condition "A.Pad_Number == '37' || B.Pad_Number == '37'")
+  (constraint min_resolved_spokes 1))

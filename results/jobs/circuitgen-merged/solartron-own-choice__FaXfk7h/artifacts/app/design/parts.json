@@ -1,0 +1,1384 @@
+{
+  "J1": {
+    "value": "SKB / DD50 plug",
+    "mpn": "DD50P-0L2-K87",
+    "lcsc": "",
+    "fp": "SKB:DD50P_Vertical",
+    "x": 37,
+    "y": 24,
+    "ang": 0,
+    "pins": {
+      "1": "D6_1",
+      "2": "D5_8",
+      "3": "D5_4",
+      "4": "D5_2",
+      "5": "D5_1",
+      "6": "D4_8",
+      "7": "D4_4",
+      "8": "D4_2",
+      "9": "D4_1",
+      "10": "D3_8",
+      "11": "D3_4",
+      "12": "D3_2",
+      "13": "D3_1",
+      "14": "D2_8",
+      "15": "D2_4",
+      "16": "D2_2",
+      "17": "D2_1",
+      "18": "D1_8",
+      "19": "D1_4",
+      "20": "D1_2",
+      "21": "D1_1",
+      "22": "D0_8",
+      "23": "D0_4",
+      "24": "D0_2",
+      "25": "D0_1",
+      "26": "PLUS",
+      "27": "MINUS",
+      "28": "MODE_A",
+      "29": "MODE_B",
+      "30": "RANGE4",
+      "31": "RANGE2",
+      "32": "RANGE1",
+      "33": "PRINT_P",
+      "34": "PRINT_L",
+      "35": "CHANGE_N",
+      "36": "OVERLOAD",
+      "37": "ISO_GND",
+      "38": "LOCK_N",
+      "39": "CONTACT_N",
+      "40": "SAMPLE_P",
+      "41": "RATIO_N",
+      "42": "FUNC42",
+      "43": "FUNC43",
+      "44": "TIME4",
+      "45": "TIME2",
+      "46": "TIME1",
+      "47": "AUTO_N",
+      "48": "CMD1",
+      "49": "CMD2",
+      "50": "CMD4"
+    }
+  },
+  "U5": {
+    "value": "74HCT165PW",
+    "mpn": "74HCT165PW,118",
+    "lcsc": "C547409",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "x": 57,
+    "y": 8,
+    "ang": 0,
+    "pins": {
+      "1": "LOAD_N",
+      "2": "SCLK",
+      "3": "D5_2",
+      "4": "D5_4",
+      "5": "D5_8",
+      "6": "D6_1",
+      "7": null,
+      "8": "ISO_GND",
+      "9": "RX",
+      "10": "Q6",
+      "11": "D1_1",
+      "12": "D1_2",
+      "13": "D1_4",
+      "14": "D1_8",
+      "15": "ISO_GND",
+      "16": "ISO_5V"
+    }
+  },
+  "C5": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 60,
+    "y": 4.25,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U6": {
+    "value": "74HCT165PW",
+    "mpn": "74HCT165PW,118",
+    "lcsc": "C547409",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "x": 45,
+    "y": 8,
+    "ang": 0,
+    "pins": {
+      "1": "LOAD_N",
+      "2": "SCLK",
+      "3": "D4_2",
+      "4": "D4_4",
+      "5": "D4_8",
+      "6": "D5_1",
+      "7": null,
+      "8": "ISO_GND",
+      "9": "Q6",
+      "10": "Q7",
+      "11": "D0_1",
+      "12": "D0_2",
+      "13": "D0_4",
+      "14": "D0_8",
+      "15": "ISO_GND",
+      "16": "ISO_5V"
+    }
+  },
+  "C6": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 48,
+    "y": 4.25,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U7": {
+    "value": "74HCT165PW",
+    "mpn": "74HCT165PW,118",
+    "lcsc": "C547409",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "x": 33,
+    "y": 8,
+    "ang": 0,
+    "pins": {
+      "1": "LOAD_N",
+      "2": "SCLK",
+      "3": "D3_2",
+      "4": "D3_4",
+      "5": "D3_8",
+      "6": "D4_1",
+      "7": null,
+      "8": "ISO_GND",
+      "9": "Q7",
+      "10": "Q8",
+      "11": "MODE_B",
+      "12": "MODE_A",
+      "13": "MINUS",
+      "14": "PLUS",
+      "15": "ISO_GND",
+      "16": "ISO_5V"
+    }
+  },
+  "C7": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 36,
+    "y": 4.25,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U8": {
+    "value": "74HCT165PW",
+    "mpn": "74HCT165PW,118",
+    "lcsc": "C547409",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "x": 21,
+    "y": 8,
+    "ang": 0,
+    "pins": {
+      "1": "LOAD_N",
+      "2": "SCLK",
+      "3": "D2_2",
+      "4": "D2_4",
+      "5": "D2_8",
+      "6": "D3_1",
+      "7": null,
+      "8": "ISO_GND",
+      "9": "Q8",
+      "10": "Q9",
+      "11": "RANGE1",
+      "12": "RANGE2",
+      "13": "RANGE4",
+      "14": "ISO_GND",
+      "15": "ISO_GND",
+      "16": "ISO_5V"
+    }
+  },
+  "C8": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 24,
+    "y": 4.25,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U9": {
+    "value": "74HCT165PW",
+    "mpn": "74HCT165PW,118",
+    "lcsc": "C547409",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "x": 9,
+    "y": 8,
+    "ang": 0,
+    "pins": {
+      "1": "LOAD_N",
+      "2": "SCLK",
+      "3": "OVERLOAD",
+      "4": "ISO_GND",
+      "5": "ISO_GND",
+      "6": "ISO_GND",
+      "7": null,
+      "8": "ISO_GND",
+      "9": "Q9",
+      "10": "ISO_GND",
+      "11": "D2_1",
+      "12": "PRINT_P",
+      "13": "PRINT_L",
+      "14": "CHANGE_N",
+      "15": "ISO_GND",
+      "16": "ISO_5V"
+    }
+  },
+  "C9": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 12,
+    "y": 4.25,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U10": {
+    "value": "TPIC6C595",
+    "mpn": "TPIC6C595PWR",
+    "lcsc": "C2877043",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "x": 47,
+    "y": 39,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "TX",
+      "3": "LOCK_N",
+      "4": "CONTACT_N",
+      "5": "FIRE_N",
+      "6": "RATIO_N",
+      "7": "ISO_5V",
+      "8": "OE_N",
+      "9": "CASCADE",
+      "10": "LATCH",
+      "11": "FUNC42",
+      "12": "FUNC43",
+      "13": "TIME4",
+      "14": "TIME2",
+      "15": "SCLK",
+      "16": "ISO_GND"
+    }
+  },
+  "C10": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 44,
+    "y": 35.2,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U11": {
+    "value": "TPIC6C595",
+    "mpn": "TPIC6C595PWR",
+    "lcsc": "C2877043",
+    "fp": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "x": 24,
+    "y": 39,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "CASCADE",
+      "3": "TIME1",
+      "4": "AUTO_N",
+      "5": "CMD1",
+      "6": "CMD2",
+      "7": "ISO_5V",
+      "8": "OE_N",
+      "9": null,
+      "10": "LATCH",
+      "11": "CMD4",
+      "12": null,
+      "13": null,
+      "14": null,
+      "15": "SCLK",
+      "16": "ISO_GND"
+    }
+  },
+  "C11": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 21,
+    "y": 35.2,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U12": {
+    "value": "74AHCT14",
+    "mpn": "74AHCT14PW,118",
+    "lcsc": "C5523",
+    "fp": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+    "x": 61,
+    "y": 39,
+    "ang": 0,
+    "pins": {
+      "1": "FIRE_N",
+      "2": "SAMPLE_P",
+      "3": "PP_IN",
+      "4": "PP_K",
+      "5": "ISO_GND",
+      "6": null,
+      "7": "ISO_GND",
+      "8": null,
+      "9": "ISO_GND",
+      "10": null,
+      "11": "ISO_GND",
+      "12": "CK_BUF",
+      "13": "CK_N",
+      "14": "ISO_5V"
+    }
+  },
+  "C12": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 64,
+    "y": 35.2,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "R1": {
+    "value": "10k",
+    "mpn": "0402WGF1002TCE",
+    "lcsc": "C25744",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 54,
+    "y": 37,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "FIRE_N"
+    }
+  },
+  "R2": {
+    "value": "10k",
+    "mpn": "0402WGF1002TCE",
+    "lcsc": "C25744",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 54,
+    "y": 41,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "OE_N"
+    }
+  },
+  "R3": {
+    "value": "47",
+    "mpn": "0402WGF470JTCE",
+    "lcsc": "C25118",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 67,
+    "y": 36.5,
+    "ang": 0,
+    "pins": {
+      "1": "CK_BUF",
+      "2": "SCLK"
+    }
+  },
+  "R12": {
+    "value": "220k",
+    "mpn": "0402WGF2203TCE",
+    "lcsc": "C25767",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 58,
+    "y": 34,
+    "ang": 0,
+    "pins": {
+      "1": "PP_IN",
+      "2": "ISO_GND"
+    }
+  },
+  "R4": {
+    "value": "22k",
+    "mpn": "0402WGF2202TCE",
+    "lcsc": "C25768",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 55,
+    "y": 33.9,
+    "ang": 0,
+    "pins": {
+      "1": "PRINT_P",
+      "2": "PP_IN"
+    }
+  },
+  "U13": {
+    "value": "TLP2361",
+    "mpn": "TLP2361(V4,E",
+    "lcsc": "C6718066",
+    "fp": "Package_SO:SO-5_4.4x3.6mm_P1.27mm",
+    "x": 80,
+    "y": 3.6,
+    "ang": 0,
+    "pins": {
+      "1": "LED13",
+      "3": "RX",
+      "4": "GND",
+      "5": "READ",
+      "6": "3V3"
+    }
+  },
+  "R13": {
+    "value": "820",
+    "mpn": "0402WGF8200TCE",
+    "lcsc": "C25135",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 74,
+    "y": 2.33,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "LED13"
+    }
+  },
+  "C13": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 86,
+    "y": 2.33,
+    "ang": 90,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "U14": {
+    "value": "TLP2361",
+    "mpn": "TLP2361(V4,E",
+    "lcsc": "C6718066",
+    "fp": "Package_SO:SO-5_4.4x3.6mm_P1.27mm",
+    "x": 80,
+    "y": 8.85,
+    "ang": 180,
+    "pins": {
+      "1": "LED14",
+      "3": "GND",
+      "4": "ISO_GND",
+      "5": "LOAD_N",
+      "6": "ISO_5V"
+    }
+  },
+  "R14": {
+    "value": "390",
+    "mpn": "0402WGF3900TCE",
+    "lcsc": "C25109",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 86,
+    "y": 10.12,
+    "ang": 0,
+    "pins": {
+      "1": "LED14",
+      "2": "CAPTURE"
+    }
+  },
+  "C14": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 74,
+    "y": 10.12,
+    "ang": 90,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U15": {
+    "value": "TLP2361",
+    "mpn": "TLP2361(V4,E",
+    "lcsc": "C6718066",
+    "fp": "Package_SO:SO-5_4.4x3.6mm_P1.27mm",
+    "x": 80,
+    "y": 14.1,
+    "ang": 180,
+    "pins": {
+      "1": "LED15",
+      "3": "GND",
+      "4": "ISO_GND",
+      "5": "CK_N",
+      "6": "ISO_5V"
+    }
+  },
+  "R15": {
+    "value": "390",
+    "mpn": "0402WGF3900TCE",
+    "lcsc": "C25109",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 86,
+    "y": 15.37,
+    "ang": 0,
+    "pins": {
+      "1": "LED15",
+      "2": "CLOCK"
+    }
+  },
+  "C15": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 74,
+    "y": 15.37,
+    "ang": 90,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U16": {
+    "value": "TLP2361",
+    "mpn": "TLP2361(V4,E",
+    "lcsc": "C6718066",
+    "fp": "Package_SO:SO-5_4.4x3.6mm_P1.27mm",
+    "x": 80,
+    "y": 19.35,
+    "ang": 180,
+    "pins": {
+      "1": "LED16",
+      "3": "GND",
+      "4": "ISO_GND",
+      "5": "TX",
+      "6": "ISO_5V"
+    }
+  },
+  "R16": {
+    "value": "390",
+    "mpn": "0402WGF3900TCE",
+    "lcsc": "C25109",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 86,
+    "y": 20.62,
+    "ang": 0,
+    "pins": {
+      "1": "LED16",
+      "2": "WRITE"
+    }
+  },
+  "C16": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 74,
+    "y": 20.62,
+    "ang": 90,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U17": {
+    "value": "TLP2361",
+    "mpn": "TLP2361(V4,E",
+    "lcsc": "C6718066",
+    "fp": "Package_SO:SO-5_4.4x3.6mm_P1.27mm",
+    "x": 80,
+    "y": 24.6,
+    "ang": 180,
+    "pins": {
+      "1": "LED17",
+      "3": "GND",
+      "4": "ISO_GND",
+      "5": "LATCH",
+      "6": "ISO_5V"
+    }
+  },
+  "R17": {
+    "value": "390",
+    "mpn": "0402WGF3900TCE",
+    "lcsc": "C25109",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 86,
+    "y": 25.87,
+    "ang": 0,
+    "pins": {
+      "1": "LED17",
+      "2": "COMMIT"
+    }
+  },
+  "C17": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 74,
+    "y": 25.87,
+    "ang": 90,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U18": {
+    "value": "TLP2361",
+    "mpn": "TLP2361(V4,E",
+    "lcsc": "C6718066",
+    "fp": "Package_SO:SO-5_4.4x3.6mm_P1.27mm",
+    "x": 80,
+    "y": 29.85,
+    "ang": 180,
+    "pins": {
+      "1": "LED18",
+      "3": "GND",
+      "4": "ISO_GND",
+      "5": "OE_N",
+      "6": "ISO_5V"
+    }
+  },
+  "R18": {
+    "value": "390",
+    "mpn": "0402WGF3900TCE",
+    "lcsc": "C25109",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 86,
+    "y": 31.12,
+    "ang": 0,
+    "pins": {
+      "1": "LED18",
+      "2": "ARM"
+    }
+  },
+  "C18": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 74,
+    "y": 31.12,
+    "ang": 90,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "U19": {
+    "value": "TLP2361",
+    "mpn": "TLP2361(V4,E",
+    "lcsc": "C6718066",
+    "fp": "Package_SO:SO-5_4.4x3.6mm_P1.27mm",
+    "x": 80,
+    "y": 35.1,
+    "ang": 0,
+    "pins": {
+      "1": "LED19",
+      "3": "PP_K",
+      "4": "GND",
+      "5": "IRQ_N",
+      "6": "3V3"
+    }
+  },
+  "R19": {
+    "value": "820",
+    "mpn": "0402WGF8200TCE",
+    "lcsc": "C25135",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 74,
+    "y": 33.83,
+    "ang": 0,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "LED19"
+    }
+  },
+  "C19": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 86,
+    "y": 33.83,
+    "ang": 90,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "PS1": {
+    "value": "TMR 1-0511",
+    "mpn": "TMR 1-0511",
+    "lcsc": "",
+    "fp": "Converter_DCDC:Converter_DCDC_TRACO_TMR-1-xxxx_Single_THT",
+    "x": 85.08,
+    "y": 44.7,
+    "ang": 180,
+    "pins": {
+      "1": "GND",
+      "2": "SW_5V",
+      "4": "ISO_5V",
+      "6": "ISO_GND"
+    }
+  },
+  "C20": {
+    "value": "4u7",
+    "mpn": "CL10A475KO8NNNC",
+    "lcsc": "C19666",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 69,
+    "y": 44,
+    "ang": 90,
+    "pins": {
+      "1": "ISO_5V",
+      "2": "ISO_GND"
+    }
+  },
+  "C21": {
+    "value": "1u",
+    "mpn": "CL05A105KA5NQNC",
+    "lcsc": "C52923",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 89.6,
+    "y": 41.4,
+    "ang": 90,
+    "pins": {
+      "1": "SW_5V",
+      "2": "GND"
+    }
+  },
+  "U1": {
+    "value": "RP2354A",
+    "mpn": "RP2354A",
+    "lcsc": "C41378174",
+    "fp": "SKB:QFN60_RP2354A",
+    "x": 109,
+    "y": 28,
+    "ang": 0,
+    "pins": {
+      "1": "3V3",
+      "2": "READ",
+      "3": "CAPTURE",
+      "4": "CLOCK",
+      "5": "WRITE",
+      "6": "1V1",
+      "7": null,
+      "8": "ARM",
+      "9": "IRQ_N",
+      "10": "POWER",
+      "11": "3V3",
+      "12": null,
+      "13": "COMMIT",
+      "14": null,
+      "15": null,
+      "16": null,
+      "17": null,
+      "18": null,
+      "19": null,
+      "20": "3V3",
+      "21": "XIN",
+      "22": "XOUT",
+      "23": "1V1",
+      "24": "SWCLK",
+      "25": "SWDIO",
+      "26": "RUN",
+      "27": null,
+      "28": null,
+      "29": null,
+      "30": "3V3",
+      "31": null,
+      "32": null,
+      "33": null,
+      "34": null,
+      "35": null,
+      "36": null,
+      "37": null,
+      "38": "3V3",
+      "39": "1V1",
+      "40": null,
+      "41": null,
+      "42": null,
+      "43": null,
+      "44": "3V3",
+      "45": "3V3",
+      "46": "3V3",
+      "47": "GND",
+      "48": null,
+      "49": "3V3",
+      "50": "GND",
+      "51": "DM",
+      "52": "DP",
+      "53": "3V3",
+      "54": "3V3",
+      "55": null,
+      "56": null,
+      "57": null,
+      "58": null,
+      "59": null,
+      "60": "CS_N",
+      "61": "GND"
+    }
+  },
+  "C22": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 102.6,
+    "y": 24.7,
+    "ang": 180,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C23": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 101.5,
+    "y": 27.25,
+    "ang": 180,
+    "pins": {
+      "1": "1V1",
+      "2": "GND"
+    }
+  },
+  "C24": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 102.6,
+    "y": 31.5,
+    "ang": 180,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C25": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 106.85,
+    "y": 33.3,
+    "ang": -90,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C26": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 109.8,
+    "y": 34.65,
+    "ang": -90,
+    "pins": {
+      "1": "1V1",
+      "2": "GND"
+    }
+  },
+  "C27": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 112.6,
+    "y": 33.3,
+    "ang": -90,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C28": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 114.4,
+    "y": 28,
+    "ang": 0,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C29": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 114.4,
+    "y": 26.8,
+    "ang": 0,
+    "pins": {
+      "1": "1V1",
+      "2": "GND"
+    }
+  },
+  "C30": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 114.4,
+    "y": 25.6,
+    "ang": 0,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C31": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 114.4,
+    "y": 24.4,
+    "ang": 0,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C32": {
+    "value": "100n",
+    "mpn": "CL05B104KO5NNNC",
+    "lcsc": "C1525",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 107.2,
+    "y": 22.65,
+    "ang": 90,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C33": {
+    "value": "4u7",
+    "mpn": "CL10A475KO8NNNC",
+    "lcsc": "C19666",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 112,
+    "y": 22.45,
+    "ang": 90,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "R5": {
+    "value": "27",
+    "mpn": "0402WGF270JTCE",
+    "lcsc": "C25100",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 109,
+    "y": 22.6,
+    "ang": -90,
+    "pins": {
+      "1": "USB_P",
+      "2": "DP"
+    }
+  },
+  "R6": {
+    "value": "27",
+    "mpn": "0402WGF270JTCE",
+    "lcsc": "C25100",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 110.2,
+    "y": 22.6,
+    "ang": -90,
+    "pins": {
+      "1": "USB_M",
+      "2": "DM"
+    }
+  },
+  "J2": {
+    "value": "USB Type B",
+    "mpn": "5787834-1",
+    "lcsc": "C592900",
+    "fp": "Connector_USB:USB_B_TE_5787834_Vertical",
+    "x": 110.6,
+    "y": 6.7,
+    "ang": 0,
+    "pins": {
+      "1": "VBUS",
+      "2": "USB_M",
+      "3": "USB_P",
+      "4": "GND",
+      "5": "GND"
+    }
+  },
+  "D1": {
+    "value": "USBLC6-2SC6",
+    "mpn": "USBLC6-2SC6",
+    "lcsc": "C7519",
+    "fp": "Package_TO_SOT_SMD:SOT-23-6",
+    "x": 109.2,
+    "y": 18.7,
+    "ang": -90,
+    "pins": {
+      "1": "USB_M",
+      "2": "GND",
+      "3": "USB_P",
+      "4": "USB_P",
+      "5": "VBUS",
+      "6": "USB_M"
+    }
+  },
+  "Y1": {
+    "value": "12 MHz",
+    "mpn": "ABM8-272-T3",
+    "lcsc": "C20625731",
+    "fp": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "x": 107.6,
+    "y": 37.3,
+    "ang": 0,
+    "pins": {
+      "1": "XIN",
+      "2": "GND",
+      "3": "XTAL",
+      "4": "GND"
+    }
+  },
+  "R7": {
+    "value": "1k",
+    "mpn": "0402WGF1001TCE",
+    "lcsc": "C11702",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 108.7,
+    "y": 33.95,
+    "ang": -90,
+    "pins": {
+      "1": "XOUT",
+      "2": "XTAL"
+    }
+  },
+  "C34": {
+    "value": "15p",
+    "mpn": "0402CG150J500NT",
+    "lcsc": "C1548",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 104,
+    "y": 38.15,
+    "ang": 180,
+    "pins": {
+      "1": "XIN",
+      "2": "GND"
+    }
+  },
+  "C35": {
+    "value": "15p",
+    "mpn": "0402CG150J500NT",
+    "lcsc": "C1548",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 111.15,
+    "y": 36.45,
+    "ang": 0,
+    "pins": {
+      "1": "XTAL",
+      "2": "GND"
+    }
+  },
+  "U2": {
+    "value": "AP2112K-3.3",
+    "mpn": "AP2112K-3.3TRG1",
+    "lcsc": "C51118",
+    "fp": "Package_TO_SOT_SMD:SOT-23-5",
+    "x": 122,
+    "y": 10,
+    "ang": 0,
+    "pins": {
+      "1": "VBUS",
+      "2": "GND",
+      "3": "VBUS",
+      "4": null,
+      "5": "3V3"
+    }
+  },
+  "C1": {
+    "value": "4u7",
+    "mpn": "CL10A475KO8NNNC",
+    "lcsc": "C19666",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 118.9,
+    "y": 9.3,
+    "ang": -90,
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    }
+  },
+  "C2": {
+    "value": "4u7",
+    "mpn": "CL10A475KO8NNNC",
+    "lcsc": "C19666",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 125.3,
+    "y": 9.3,
+    "ang": -90,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "U3": {
+    "value": "TLV73311",
+    "mpn": "TLV73311PDBVR",
+    "lcsc": "C2865431",
+    "fp": "Package_TO_SOT_SMD:SOT-23-5",
+    "x": 122,
+    "y": 28,
+    "ang": 180,
+    "pins": {
+      "1": "3V3",
+      "2": "GND",
+      "3": "3V3",
+      "4": null,
+      "5": "1V1"
+    }
+  },
+  "C3": {
+    "value": "1u",
+    "mpn": "CL05A105KA5NQNC",
+    "lcsc": "C52923",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 125,
+    "y": 28.6,
+    "ang": 90,
+    "pins": {
+      "1": "3V3",
+      "2": "GND"
+    }
+  },
+  "C4": {
+    "value": "4u7",
+    "mpn": "CL10A475KO8NNNC",
+    "lcsc": "C19666",
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "x": 118.9,
+    "y": 28.6,
+    "ang": 90,
+    "pins": {
+      "1": "1V1",
+      "2": "GND"
+    }
+  },
+  "U4": {
+    "value": "TPS22919",
+    "mpn": "TPS22919DCKR",
+    "lcsc": "C2149796",
+    "fp": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "x": 95,
+    "y": 36,
+    "ang": 180,
+    "pins": {
+      "1": "VBUS",
+      "2": "GND",
+      "3": "POWER",
+      "4": null,
+      "5": "SW_5V",
+      "6": "SW_5V"
+    }
+  },
+  "C36": {
+    "value": "1u",
+    "mpn": "CL05A105KA5NQNC",
+    "lcsc": "C52923",
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "x": 98,
+    "y": 36.5,
+    "ang": 90,
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    }
+  },
+  "R8": {
+    "value": "10k",
+    "mpn": "0402WGF1002TCE",
+    "lcsc": "C25744",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 98,
+    "y": 33.2,
+    "ang": 0,
+    "pins": {
+      "1": "POWER",
+      "2": "GND"
+    }
+  },
+  "R9": {
+    "value": "10k",
+    "mpn": "0402WGF1002TCE",
+    "lcsc": "C25744",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 91,
+    "y": 29,
+    "ang": 0,
+    "pins": {
+      "1": "ARM",
+      "2": "GND"
+    }
+  },
+  "R10": {
+    "value": "10k",
+    "mpn": "0402WGF1002TCE",
+    "lcsc": "C25744",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 116,
+    "y": 35,
+    "ang": 0,
+    "pins": {
+      "1": "RUN",
+      "2": "3V3"
+    }
+  },
+  "R11": {
+    "value": "1k",
+    "mpn": "0402WGF1001TCE",
+    "lcsc": "C11702",
+    "fp": "Resistor_SMD:R_0402_1005Metric",
+    "x": 100,
+    "y": 20.5,
+    "ang": 0,
+    "pins": {
+      "1": "BOOT",
+      "2": "CS_N"
+    }
+  },
+  "TP1": {
+    "value": "BOOT",
+    "mpn": "",
+    "lcsc": "",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "x": 103.0,
+    "y": 44.7,
+    "ang": 0,
+    "pins": {
+      "1": "BOOT"
+    }
+  },
+  "TP2": {
+    "value": "GND",
+    "mpn": "",
+    "lcsc": "",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "x": 106.7,
+    "y": 44.7,
+    "ang": 0,
+    "pins": {
+      "1": "GND"
+    }
+  },
+  "TP3": {
+    "value": "RUN",
+    "mpn": "",
+    "lcsc": "",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "x": 110.4,
+    "y": 44.7,
+    "ang": 0,
+    "pins": {
+      "1": "RUN"
+    }
+  },
+  "TP4": {
+    "value": "GND",
+    "mpn": "",
+    "lcsc": "",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "x": 114.1,
+    "y": 44.7,
+    "ang": 0,
+    "pins": {
+      "1": "GND"
+    }
+  },
+  "TP5": {
+    "value": "SWCLK",
+    "mpn": "",
+    "lcsc": "",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "x": 117.8,
+    "y": 44.7,
+    "ang": 0,
+    "pins": {
+      "1": "SWCLK"
+    }
+  },
+  "TP6": {
+    "value": "SWDIO",
+    "mpn": "",
+    "lcsc": "",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "x": 121.5,
+    "y": 44.7,
+    "ang": 0,
+    "pins": {
+      "1": "SWDIO"
+    }
+  },
+  "TP7": {
+    "value": "GND",
+    "mpn": "",
+    "lcsc": "",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "x": 125.2,
+    "y": 44.7,
+    "ang": 0,
+    "pins": {
+      "1": "GND"
+    }
+  },
+  "TP8": {
+    "value": "3V3",
+    "mpn": "",
+    "lcsc": "",
+    "fp": "TestPoint:TestPoint_Pad_D1.5mm",
+    "x": 128.9,
+    "y": 44.7,
+    "ang": 0,
+    "pins": {
+      "1": "3V3"
+    }
+  }
+}

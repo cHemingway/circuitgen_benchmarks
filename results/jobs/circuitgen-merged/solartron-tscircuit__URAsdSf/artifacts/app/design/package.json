@@ -1,0 +1,22 @@
+{
+  "name": "design",
+  "version": "1.0.0",
+  "description": "Solartron 70754 optical BCD interface",
+  "main": "board.tsx",
+  "scripts": {
+    "test": "python verify.py",
+    "build": "bash build.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "three": "^0.188.0",
+    "tscircuit": "0.0.3386",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "type": "module"
+}
