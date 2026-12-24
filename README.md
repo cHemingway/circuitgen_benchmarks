@@ -1,5 +1,10 @@
 # Circuit design benchmark: results
 
+![3D renders of the boards designed by Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon](results/board-renders.png)
+
+*Each model's KiCad board, made with its own choice of tools, drawn to the same scale. Some parts, including the USB sockets and
+microcontrollers, are simplified stand-ins.*
+
 How well can AI models design a real circuit board? Each was given the same brief: design a USB interface, built around an
 RP2354A microcontroller, that plugs into a Solartron 7075 multimeter, from the multimeter's scanned service manual to Gerbers.
 
